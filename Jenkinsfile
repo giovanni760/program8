@@ -36,9 +36,4 @@ pipeline {
             }
         }
     }
-
-    post {
-        success { echo 'Programa 8 construido, probado y entregado.' }
-        failure { echo 'Fallo alguna etapa; revisa el log de la consola.' }
-    }
 }
